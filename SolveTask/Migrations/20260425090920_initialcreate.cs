@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace SolveTask.Migrations
+namespace P01_StudentSystem.Migrations
 {
     /// <inheritdoc />
     public partial class initialcreate : Migration

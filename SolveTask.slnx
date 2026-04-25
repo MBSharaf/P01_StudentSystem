@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="SolveTask/SolveTask.csproj" />
+  <Project Path="P02_SalesDatabase/P02_SalesDatabase.csproj" />
+  <Project Path="SolveTask/P01_StudentSystem.csproj" />
 </Solution>

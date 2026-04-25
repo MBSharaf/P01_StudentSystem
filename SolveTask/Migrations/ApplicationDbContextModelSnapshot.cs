@@ -8,7 +8,7 @@ using SolveTask.DataAcesess;
 
 #nullable disable
 
-namespace SolveTask.Migrations
+namespace P01_StudentSystem.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
     partial class ApplicationDbContextModelSnapshot : ModelSnapshot

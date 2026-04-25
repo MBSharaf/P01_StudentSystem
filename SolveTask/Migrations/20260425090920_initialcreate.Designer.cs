@@ -9,10 +9,10 @@ using SolveTask.DataAcesess;
 
 #nullable disable
 
-namespace SolveTask.Migrations
+namespace P01_StudentSystem.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20260425083412_initialcreate")]
+    [Migration("20260425090920_initialcreate")]
     partial class initialcreate
     {
         /// <inheritdoc />
